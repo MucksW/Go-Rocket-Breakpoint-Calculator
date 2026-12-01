@@ -172,7 +172,7 @@
       "id": "BLEAKWIND_STORM",
       "name": "Bleakwind Storm",
       "type": "FLYING",
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "BLIZZARD": {
@@ -249,7 +249,7 @@
       "id": "BRUTAL_SWING",
       "name": "Brutal Swing",
       "type": "DARK",
-      "power": 55,
+      "power": 60,
       "turns": 1
     },
     "BUBBLE": {
@@ -361,7 +361,7 @@
       "id": "CROSS_CHOP",
       "name": "Cross Chop",
       "type": "FIGHTING",
-      "power": 55,
+      "power": 60,
       "turns": 1
     },
     "CROSS_POISON": {
@@ -914,7 +914,7 @@
       "id": "HEAT_WAVE",
       "name": "Heat Wave",
       "type": "FIRE",
-      "power": 75,
+      "power": 85,
       "turns": 1
     },
     "HEAVY_SLAM": {
@@ -1418,7 +1418,7 @@
       "id": "MUD_BOMB",
       "name": "Mud Bomb",
       "type": "GROUND",
-      "power": 65,
+      "power": 75,
       "turns": 1
     },
     "MUD_SHOT": {
@@ -1789,7 +1789,7 @@
       "id": "ROCK_SLIDE",
       "name": "Rock Slide",
       "type": "ROCK",
-      "power": 75,
+      "power": 70,
       "turns": 1
     },
     "ROCK_SMASH": {
@@ -1845,7 +1845,7 @@
       "id": "SANDSEAR_STORM",
       "name": "Sandsear Storm",
       "type": "GROUND",
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "SAND_ATTACK": {
@@ -2167,7 +2167,7 @@
       "id": "SYNCHRONOISE",
       "name": "Synchronoise",
       "type": "PSYCHIC",
-      "power": 80,
+      "power": 65,
       "turns": 1
     },
     "TACKLE": {
@@ -2426,7 +2426,7 @@
       "id": "WILDBOLT_STORM",
       "name": "Wildbolt Storm",
       "type": "ELECTRIC",
-      "power": 60,
+      "power": 70,
       "turns": 1
     },
     "WILD_CHARGE": {

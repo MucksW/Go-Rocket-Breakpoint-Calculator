@@ -350,7 +350,8 @@
     },
     "fastMoves": [
       "BITE",
-      "WATER_GUN"
+      "WATER_GUN",
+      "WATERFALL"
     ],
     "isShadow": false,
     "isMega": false
@@ -369,7 +370,8 @@
     },
     "fastMoves": [
       "BITE",
-      "WATER_GUN"
+      "WATER_GUN",
+      "WATERFALL"
     ],
     "isShadow": true,
     "isMega": false
@@ -5891,7 +5893,8 @@
     },
     "fastMoves": [
       "LOW_KICK",
-      "THUNDER_SHOCK"
+      "THUNDER_SHOCK",
+      "KARATE_CHOP"
     ],
     "isShadow": false,
     "isMega": false
@@ -5910,7 +5913,8 @@
     },
     "fastMoves": [
       "LOW_KICK",
-      "THUNDER_SHOCK"
+      "THUNDER_SHOCK",
+      "KARATE_CHOP"
     ],
     "isShadow": true,
     "isMega": false
@@ -8045,7 +8049,8 @@
     },
     "fastMoves": [
       "CHARGE_BEAM",
-      "TACKLE"
+      "TACKLE",
+      "THUNDER_SHOCK"
     ],
     "isShadow": false,
     "isMega": false
@@ -8064,7 +8069,8 @@
     },
     "fastMoves": [
       "CHARGE_BEAM",
-      "TACKLE"
+      "TACKLE",
+      "THUNDER_SHOCK"
     ],
     "isShadow": true,
     "isMega": false
@@ -8220,7 +8226,8 @@
     },
     "fastMoves": [
       "COUNTER",
-      "ROCK_THROW"
+      "ROCK_THROW",
+      "LOW_KICK"
     ],
     "isShadow": false,
     "isMega": false
@@ -8239,7 +8246,8 @@
     },
     "fastMoves": [
       "COUNTER",
-      "ROCK_THROW"
+      "ROCK_THROW",
+      "LOW_KICK"
     ],
     "isShadow": true,
     "isMega": false
@@ -22137,7 +22145,8 @@
     },
     "fastMoves": [
       "WATER_GUN",
-      "ROCK_THROW"
+      "ROCK_THROW",
+      "LOW_KICK"
     ],
     "isShadow": false,
     "isMega": false
@@ -22156,7 +22165,8 @@
     },
     "fastMoves": [
       "WATER_GUN",
-      "ROCK_THROW"
+      "ROCK_THROW",
+      "LOW_KICK"
     ],
     "isShadow": true,
     "isMega": false
@@ -23409,7 +23419,8 @@
     },
     "fastMoves": [
       "ACID",
-      "SPARK"
+      "SPARK",
+      "VOLT_SWITCH"
     ],
     "isShadow": false,
     "isMega": false
@@ -28713,7 +28724,8 @@
       "hp": 146
     },
     "fastMoves": [
-      "COUNTER"
+      "COUNTER",
+      "SOAK"
     ],
     "isShadow": false,
     "isMega": false
@@ -30476,7 +30488,8 @@
     },
     "fastMoves": [
       "SPARK",
-      "BITE"
+      "BITE",
+      "VOLT_SWITCH"
     ],
     "isShadow": false,
     "isMega": false
