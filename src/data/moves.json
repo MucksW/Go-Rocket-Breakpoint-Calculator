@@ -322,6 +322,13 @@
       "power": 60,
       "turns": 1
     },
+    "CHILLING_WATER_PLUS": {
+      "id": "CHILLING_WATER_PLUS",
+      "name": "Chilling Water+",
+      "type": "WATER",
+      "power": 45,
+      "turns": 1
+    },
     "CLANGING_SCALES": {
       "id": "CLANGING_SCALES",
       "name": "Clanging Scales",
