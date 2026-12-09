@@ -13025,6 +13025,26 @@
     "isMega": false
   },
   {
+    "id": "SWALOTM",
+    "name": "Swalot",
+    "types": [
+      "POISON",
+      "NONE"
+    ],
+    "baseStats": {
+      "atk": 140,
+      "def": 159,
+      "hp": 225
+    },
+    "fastMoves": [
+      "INFESTATION",
+      "ROCK_SMASH",
+      "MUD_SHOT"
+    ],
+    "isShadow": false,
+    "isMega": false
+  },
+  {
     "id": "CARVANHA",
     "name": "Carvanha",
     "types": [
