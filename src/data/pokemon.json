@@ -18901,6 +18901,25 @@
     "isMega": false
   },
   {
+    "id": "FROSLASS_MEGA",
+    "name": "Froslass (Mega)",
+    "types": [
+      "ICE",
+      "GHOST"
+    ],
+    "baseStats": {
+      "atk": 289,
+      "def": 194,
+      "hp": 172
+    },
+    "fastMoves": [
+      "HEX",
+      "POWDER_SNOW"
+    ],
+    "isShadow": false,
+    "isMega": true
+  },
+  {
     "id": "ROTOM",
     "name": "Rotom",
     "types": [
@@ -28782,9 +28801,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28802,9 +28827,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28822,9 +28853,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28842,9 +28879,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28862,9 +28905,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28882,9 +28931,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28902,9 +28957,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28922,9 +28983,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28942,9 +29009,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28962,9 +29035,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -28982,9 +29061,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29002,9 +29087,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29022,9 +29113,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29042,9 +29139,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29062,9 +29165,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29082,9 +29191,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29102,9 +29217,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false
@@ -29122,9 +29243,15 @@
       "hp": 216
     },
     "fastMoves": [
-      "TACKLE",
       "TAKE_DOWN",
-      "BITE"
+      "BITE",
+      "AIR_SLASH",
+      "SNARL",
+      "ICE_FANG",
+      "THUNDER_FANG",
+      "FIRE_FANG",
+      "METAL_SOUND",
+      "SHADOW_CLAW"
     ],
     "isShadow": false,
     "isMega": false

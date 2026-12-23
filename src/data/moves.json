@@ -84,6 +84,13 @@
       "power": 55,
       "turns": 1
     },
+    "ARMOR_CANNON": {
+      "id": "ARMOR_CANNON",
+      "name": "Armor Cannon",
+      "type": "FIRE",
+      "power": 90,
+      "turns": 1
+    },
     "ASTONISH": {
       "id": "ASTONISH",
       "name": "Astonish",
@@ -152,6 +159,13 @@
       "name": "Bite",
       "type": "DARK",
       "power": 2,
+      "turns": 1
+    },
+    "BITTER_BLADE": {
+      "id": "BITTER_BLADE",
+      "name": "Bitter Blade",
+      "type": "FIRE",
+      "power": 60,
       "turns": 1
     },
     "BLAST_BURN": {
@@ -446,6 +460,13 @@
       "name": "Discharge",
       "type": "ELECTRIC",
       "power": 55,
+      "turns": 1
+    },
+    "DISCHARGE_PLUS": {
+      "id": "DISCHARGE_PLUS",
+      "name": "Discharge+",
+      "type": "ELECTRIC",
+      "power": 50,
       "turns": 1
     },
     "DIVE": {
@@ -1127,6 +1148,13 @@
       "power": 90,
       "turns": 1
     },
+    "ICE_BEAM_PLUS": {
+      "id": "ICE_BEAM_PLUS",
+      "name": "Ice Beam+",
+      "type": "ICE",
+      "power": 80,
+      "turns": 1
+    },
     "ICE_BURN": {
       "id": "ICE_BURN",
       "name": "Ice Burn",
@@ -1441,6 +1469,13 @@
       "type": "GROUND",
       "power": 11,
       "turns": 3
+    },
+    "MULTI_ATTACK": {
+      "id": "MULTI_ATTACK",
+      "name": "Multi-Attack",
+      "type": "NORMAL",
+      "power": 75,
+      "turns": 1
     },
     "MYSTICAL_FIRE": {
       "id": "MYSTICAL_FIRE",
